@@ -1,1 +1,1 @@
-If anyone need thi8s type of website then you can email me i will resp[onse you.
+If anyone need this type of website then you can email me i will response you.
